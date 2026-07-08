@@ -1,0 +1,2 @@
+POSITIVE_WORDS = ["love", "good", "great", "awesome", "amazing", "beautiful", "best", "nice", "excellent", "masterpiece"]
+NEGATIVE_WORDS = ["bad", "worst", "boring", "waste", "hate", "slow", "stupid", "terrible", "worst", "fail"]
